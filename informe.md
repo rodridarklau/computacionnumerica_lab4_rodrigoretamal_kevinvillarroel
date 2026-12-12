@@ -512,7 +512,7 @@ La revisión documental complementaria contó con asistencia de ChatGPT (GPT-6.2
 
 ## Prompts utilizados
 
-La tabla documenta las consultas realizadas durante el desarrollo, la integración y la revisión del laboratorio. Los registros 1–17 y 19–20 reproducen los prompts textuales; el registro 18 contiene un extracto de la consulta de revisión documental. Se identifican los modelos, los aportes aprovechados y las comprobaciones asociadas a cada registro.
+La tabla documenta las consultas realizadas durante el desarrollo, la integración y la revisión del laboratorio. Los registros 1–17 y 19 reproducen los prompts textuales; el registro 18 contiene un extracto de la consulta de revisión documental. Se identifican los modelos, los aportes aprovechados y las comprobaciones asociadas a cada registro.
 
 | N° | Pregunta e inciso | Herramienta y modelo | Prompt textual | Qué se utilizó de la respuesta | Cómo se verificó |
 |---:|---|---|---|---|---|
