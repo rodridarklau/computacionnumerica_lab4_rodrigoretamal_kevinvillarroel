@@ -115,7 +115,7 @@ class InformeTest(unittest.TestCase):
         columnas = [celda.strip() for celda in lineas_tabla[0].split("|")[1:-1]]
         self.assertEqual(len(columnas), 6)
         self.assertEqual(columnas[:3], ["N°", "Pregunta e inciso", "Herramienta y modelo"])
-        self.assertEqual(columnas[3], "Prompt textual o descripción de consulta")
+        self.assertEqual(columnas[3], "Prompt textual")
         self.assertEqual(columnas[4:], ["Qué se utilizó de la respuesta", "Cómo se verificó"])
         self.assertRegex(lineas_tabla[1], r"^\|(?:\s*:?-+:?\s*\|){6}$")
 

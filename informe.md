@@ -512,9 +512,9 @@ La revisión documental complementaria contó con asistencia de ChatGPT (GPT-6.2
 
 ## Prompts utilizados
 
-La tabla documenta las consultas realizadas durante el desarrollo, la integración y la revisión del laboratorio. Los registros 1–8 describen el contenido de las consultas originales; los registros 9–17 y 19 reproducen los mensajes, y el registro 18 contiene un extracto de la consulta de revisión documental. Se identifican los modelos, los aportes aprovechados y las comprobaciones asociadas a cada registro.
+La tabla documenta las consultas realizadas durante el desarrollo, la integración y la revisión del laboratorio. Los registros 1–17 y 19–20 reproducen los prompts textuales; el registro 18 contiene un extracto de la consulta de revisión documental. Se identifican los modelos, los aportes aprovechados y las comprobaciones asociadas a cada registro.
 
-| N° | Pregunta e inciso | Herramienta y modelo | Prompt textual o descripción de consulta | Qué se utilizó de la respuesta | Cómo se verificó |
+| N° | Pregunta e inciso | Herramienta y modelo | Prompt textual | Qué se utilizó de la respuesta | Cómo se verificó |
 |---:|---|---|---|---|---|
 | 1 | P1–P5 (21 incisos) | Codex (GPT-6) | Desarrolla los 21 incisos del Laboratorio 4 según la pauta. Transcribe los datos, implementa los métodos, genera tablas y gráficos, verifica los resultados con cálculos independientes y documenta la ejecución, las pruebas y el uso de IA. Audita el cumplimiento de la rúbrica y conserva el historial. | Datos transcritos, código, resultados, gráficos y redacción del informe. | Cotejo con el PDF, cálculos independientes y pruebas automatizadas. |
 | 2 | Preparación de la publicación | Codex (GPT-6) | Prepara y publica el laboratorio en el repositorio de GitHub indicado. Actualiza la identificación y las referencias, conserva los commits, revisa los archivos y el historial antes de publicar, ejecuta los módulos y las pruebas, y comprueba la reproducción desde una clonación. | Actualización de la identificación y las referencias. Revisión del historial y del remoto. | Se ejecutaron los módulos y las pruebas y se cotejaron las salidas con el informe. |
