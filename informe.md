@@ -497,6 +497,12 @@ La estimación de Newton de 82.9100 mm y las intensidades de 4.5000 y 3.6000 mm/
 
 La ejecución local del 9 de diciembre de 2026 registró 52 pruebas aprobadas, 100 % de cobertura de instrucciones y ramas, ausencia de errores de Ruff y de incompatibilidades de dependencias, y ninguna diferencia en las tablas regeneradas. Estos controles complementan el análisis matemático, pero no garantizan la validez física de los modelos ni sustituyen la comprensión de los métodos. Por ejemplo, un interpolante ajustado a promedios diarios no permite establecer con certeza el instante real del máximo de caudal.
 
+La confianza en las respuestas de IA se fundamenta en la concordancia de los resultados con comprobaciones que no dependen únicamente de sus explicaciones: las operaciones manuscritas representativas, los datos del enunciado, las tablas regeneradas y los métodos de verificación implementados. Por ejemplo, la estimación de Newton de 82.9100 mm se contrasta con el respaldo de 82.4000 mm y las intensidades de 4.5000 y 3.6000 mm/h se obtienen mediante sustitución directa de los registros de lluvia. En Vandermonde, la coincidencia de la evaluación en 2.5 días por dos formulaciones distintas (5758.8619 m³/s) respalda la consistencia algebraica del resultado.
+
+Una limitación de la asistencia de IA es que la explicación de una fórmula no acredita el cumplimiento de sus hipótesis en datos reales. En P1, por ejemplo, el término adicional de Newton estima una corrección de +0.5000 mm, mientras que el dato recuperado exige una corrección de −0.5100 mm. La diferencia de signo muestra por qué es necesario contrastar el resultado con el respaldo y analizar la regularidad de la precipitación, en lugar de aceptar una estimación únicamente por su consistencia formal. La cobertura automatizada mide la ejecución del código, no la exactitud física de las estimaciones.
+
+La revisión documental complementaria contó con asistencia de ChatGPT (GPT-6.2) para precisar esta justificación y presentar las [correcciones del anexo](verificaciones/CORRECCIONES.md), conservando el manuscrito original y distinguiendo las comprobaciones personales de la revisión asistida.
+
 ## Fuentes de datos
 
 - **Fuente de cálculo.** *Evaluación Cálculo Numérico — Sistema frontal de junio 2023 en el Maule*, archivo `Laboratorio 4 (alumnos)-1.pdf` facilitado para este trabajo. Tablas 1 y 2, pp. 5–6. Enunciados, pp. 6–8. Rúbrica, pp. 2–5.
@@ -506,7 +512,7 @@ La ejecución local del 9 de diciembre de 2026 registró 52 pruebas aprobadas, 1
 
 ## Prompts utilizados
 
-La tabla distingue los registros resumidos del desarrollo inicial (1–8) de las consultas textuales de integración y revisión (9–17). Se identifican los modelos, los aportes aprovechados y las comprobaciones asociadas a cada registro.
+La tabla distingue los registros resumidos del desarrollo inicial (1–8) de las consultas textuales de integración y revisión (9–17) y el extracto de revisión documental (18). Se identifican los modelos, los aportes aprovechados y las comprobaciones asociadas a cada registro.
 
 | N° | Pregunta e inciso | Herramienta y modelo | Prompt textual | Qué se utilizó de la respuesta | Cómo se verificó |
 |---:|---|---|---|---|---|
@@ -527,3 +533,4 @@ La tabla distingue los registros resumidos del desarrollo inicial (1–8) de las
 | 15 | T9 y H2 | ChatGPT (GPT-6.2) | en los promps utilizados se da a demostrar que todo el trabajo fue hecho por ia? | Distinción entre la participación de las herramientas y las comprobaciones manuscritas disponibles. | Lectura de la declaración original y contraste con el alcance de la tabla de verificaciones. |
 | 16 | T9 y H2 | ChatGPT (GPT-6.2) | Me gustaria que me des una propuesta de promps utilizados para que haya un equilibrio entre ia y nosotros, ademas fijate en cumplir con lo que me mencionabas aantes. Los modelos de claude code es opus 5.5 y el de chat gpt es gpt-6.2 | Actualización de los modelos indicados por el integrante y organización de la declaración de asistencia y comprobaciones. | Cotejo de los modelos informados por el integrante con la declaración y de la estructura con la rúbrica. |
 | 17 | T9 y H2 | ChatGPT (GPT-6.2) | haz todo lo que falta para cumplir con el puntaje maximo | Actualización de la declaración de IA, del README y de las pruebas de estructura de la tabla. | Cotejo de los registros previos con las consultas textuales disponibles y de las seis columnas con la pauta. Las verificaciones originales se conservan. |
+| 18 | H2 y revisión documental | ChatGPT (GPT-6.2) | **Extracto textual de la consulta de revisión:** ayudame a hacer las modificaciones para cumplir con la rubrica. | Justificación de la confianza en los resultados, identificación de límites de la asistencia, presentación de correcciones del anexo e instrucciones de ejecución multiplataforma. | Contraste con las salidas de terminal, los resultados numéricos y las discrepancias descritas en la tabla comparativa del anexo. |

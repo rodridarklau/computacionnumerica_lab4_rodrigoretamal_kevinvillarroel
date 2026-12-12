@@ -35,3 +35,7 @@ La diferencia absoluta se calcula sobre las cifras mostradas en unidades compara
 | P5.4 · p. 5 | Órdenes globales de las cuatro reglas y elección del método | La prueba de convergencia en Python confirma los órdenes 2, 4, 4 y 6. El informe elige Simpson 1/3. | Trapecio $O(h^2)$, Simpson 1/3 y 3/8 $O(h^4)$ y Boole $O(h^6)$. El manuscrito elige Simpson 1/3. | 0 en los exponentes | Parcial | La elección se justifica por el equilibrio entre precisión y costo. Falta relacionarla con el muestreo diario y la diferencia de volumen entre reglas. |
 
 El cotejo documenta coincidencias y diferencias de transcripción, notación y unidades. Las comprobaciones son representativas y la valoración de esta evidencia para H2 corresponde al docente.
+
+## Correcciones complementarias
+
+[Desarrollo corregido de las discrepancias de unidades, transcripción y notación](CORRECCIONES.md). Se conserva el PDF original como evidencia.

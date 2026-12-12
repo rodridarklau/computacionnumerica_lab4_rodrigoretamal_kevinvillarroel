@@ -65,6 +65,22 @@ $env:MPLCONFIGDIR = Join-Path (Get-Location).Path '.mplconfig'
 
 Si ya están instaladas las versiones indicadas, se puede usar `python` en lugar de `.\.venv\Scripts\python.exe`. Los módulos sobrescriben las tablas y los gráficos correspondientes en [results/](results/). Cada tabla usa punto decimal y tiene las unidades en su encabezado o en una columna dedicada. Los CSV generados usan finales de línea LF también al clonarse en Windows.
 
+### Linux y macOS (Bash o Zsh)
+
+Desde la raíz del repositorio, con Python 3.14 instalado:
+
+```bash
+python3.14 --version
+python3.14 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+export MPLCONFIGDIR="$PWD/.mplconfig"
+.venv/bin/python -X utf8 -m src.p1_newton
+.venv/bin/python -X utf8 -m src.p2_vandermonde_lagrange
+.venv/bin/python -X utf8 -m src.p3_derivacion
+.venv/bin/python -X utf8 -m src.p4_integracion
+.venv/bin/python -X utf8 -m src.p5_volumenes
+```
+
 ## Validación de desarrollo
 
 El archivo de desarrollo añade Ruff, Coverage.py y Pillow para verificar los gráficos. Ejecuta estos comandos desde la raíz después de crear el entorno virtual.
@@ -76,6 +92,18 @@ $env:MPLCONFIGDIR = Join-Path (Get-Location).Path '.mplconfig'
 .\.venv\Scripts\python.exe -m ruff check --no-cache src tests
 .\.venv\Scripts\python.exe -X utf8 -m coverage run -m unittest discover -s tests -v
 .\.venv\Scripts\python.exe -m coverage report
+git diff --exit-code -- results/tablas
+```
+
+En Linux y macOS, después de crear el entorno virtual:
+
+```bash
+.venv/bin/python -m pip install -r requirements-dev.txt
+.venv/bin/python -m pip check
+export MPLCONFIGDIR="$PWD/.mplconfig"
+.venv/bin/python -m ruff check --no-cache src tests
+.venv/bin/python -X utf8 -m coverage run -m unittest discover -s tests -v
+.venv/bin/python -m coverage report
 git diff --exit-code -- results/tablas
 ```
 
@@ -91,4 +119,4 @@ La declaración del informe identifica las herramientas, los modelos, los inciso
 
 ## Respaldo matemático manuscrito
 
-Comparamos los resultados de Python con cálculos manuales representativos, realizados en una tablet con apoyo de una calculadora. El anexo documenta las coincidencias, las discrepancias y el alcance de cada comprobación. [PDF manuscrito](verificaciones/verificaciones_manuales_rodrigo_kevin.pdf) · [Metodología y tabla comparativa](verificaciones/README.md#comparación-de-resultados)
+Comparamos los resultados de Python con cálculos manuales representativos, realizados en una tablet con apoyo de una calculadora. El anexo documenta las coincidencias, las discrepancias y el alcance de cada comprobación. [PDF manuscrito](verificaciones/verificaciones_manuales_rodrigo_kevin.pdf) · [Metodología y tabla comparativa](verificaciones/README.md#comparación-de-resultados) · [Correcciones del anexo manuscrito](verificaciones/CORRECCIONES.md)
