@@ -96,18 +96,16 @@ class InformeTest(unittest.TestCase):
         totales = [sum(map(Decimal, columna)) for columna in zip(*(fila[3:] for fila in lluvia), strict=True)]
         self.assertEqual(list(map(Decimal, filas[-1][1:])), totales)
 
-    def test_tabla_de_prompts_resumidos(self):
+    def test_tabla_de_prompts_numeracion_y_contenido(self):
         seccion = self.informe.split("\n## Prompts utilizados\n", 1)[1]
         filas = filas_markdown(seccion)
         for numero, fila in enumerate(filas, start=1):
             self.assertEqual(len(fila), 6)
             self.assertEqual(fila[0], str(numero))
-        prompts_codex = [fila[3] for fila in filas if fila[2].startswith("Codex")]
-        self.assertEqual(len(prompts_codex), 4)
-        for prompt in prompts_codex:
-            self.assertTrue(20 <= len(prompt.split()) <= 50, prompt)
+            self.assertTrue(fila[3].strip(), f"Falta el contenido del registro {numero}")
+            self.assertTrue(fila[2].strip(), f"Falta la herramienta del registro {numero}")
 
-    def test_declaracion_de_resumen_y_t9(self):
+    def test_estructura_de_declaracion_t9(self):
         _, titulo, contenido = self.informe.partition("\n## Prompts utilizados\n")
         self.assertTrue(titulo, "Falta el apartado Prompts utilizados")
         seccion = contenido.split("\n## ", 1)[0]
@@ -117,7 +115,7 @@ class InformeTest(unittest.TestCase):
         columnas = [celda.strip() for celda in lineas_tabla[0].split("|")[1:-1]]
         self.assertEqual(len(columnas), 6)
         self.assertEqual(columnas[:3], ["N°", "Pregunta e inciso", "Herramienta y modelo"])
-        self.assertIn(columnas[3], ("Prompt", "Prompt resumido"))
+        self.assertEqual(columnas[3], "Prompt textual")
         self.assertEqual(columnas[4:], ["Qué se utilizó de la respuesta", "Cómo se verificó"])
         self.assertRegex(lineas_tabla[1], r"^\|(?:\s*:?-+:?\s*\|){6}$")
 

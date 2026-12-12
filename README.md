@@ -18,7 +18,7 @@ Analizamos el sistema frontal de junio de 2023 en la Región del Maule, Chile. L
 ## Estructura
 
 ```text
-prototipo/
+computacionnumerica_lab4_rodrigoretamal_kevinvillarroel/
 ├── README.md
 ├── informe.md
 ├── requirements.txt
@@ -84,13 +84,11 @@ La suite coteja las tablas con el informe y con referencias independientes. Mide
 ## Herramientas de IA
 
 - **OpenAI Codex (GPT-6).** Apoyó el desarrollo, la documentación, la preparación de la publicación, la validación técnica y el cotejo del anexo manuscrito.
-- **ChatGPT.** Se consultó para aplicar fórmulas, resolver ejercicios, interpretar resultados y revisar cálculos manuales.
-- **Claude Code.** Apoyó la implementación inicial en Python, la revisión de fórmulas y resultados, la detección de errores, el cotejo del código con el informe y la revisión del cumplimiento de la rúbrica.
+- **ChatGPT (GPT-6.2).** Se consultó para aplicar fórmulas, resolver ejercicios, interpretar resultados y revisar cálculos manuales.
+- **Claude Code (Opus 5.5).** Apoyó la implementación inicial en Python, la revisión de fórmulas y resultados, la detección de errores, el cotejo del código con el informe y la revisión del cumplimiento de la rúbrica.
 
-La declaración del informe vincula cada consulta resumida con sus incisos, su aporte y su verificación. T9 exige prompts textuales y la versión resumida no satisface íntegramente ese requisito. [Prompts utilizados](informe.md#prompts-utilizados) · [Uso responsable de la inteligencia artificial](informe.md#uso-responsable-de-la-inteligencia-artificial)
-
-El enunciado establece una entrega individual. Queda pendiente confirmar la autorización docente para presentar este trabajo en pareja.
+La declaración del informe identifica las herramientas, los modelos, los incisos, los aportes y las verificaciones de cada registro. [Prompts utilizados](informe.md#prompts-utilizados) · [Uso responsable de la inteligencia artificial](informe.md#uso-responsable-de-la-inteligencia-artificial)
 
 ## Respaldo matemático manuscrito
 
-Comparamos los resultados de Python con cálculos manuales representativos, realizados en una tablet con apoyo de una calculadora. El anexo documenta las coincidencias, las discrepancias y el alcance de cada comprobación para H2. [PDF manuscrito](verificaciones/verificaciones_manuales_rodrigo_kevin.pdf) · [Metodología y tabla comparativa](verificaciones/README.md#comparación-de-resultados)
+Comparamos los resultados de Python con cálculos manuales representativos, realizados en una tablet con apoyo de una calculadora. El anexo documenta las coincidencias, las discrepancias y el alcance de cada comprobación. [PDF manuscrito](verificaciones/verificaciones_manuales_rodrigo_kevin.pdf) · [Metodología y tabla comparativa](verificaciones/README.md#comparación-de-resultados)
